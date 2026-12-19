@@ -9,3 +9,6 @@ jobs:
     steps:
       - name: Say Hello
         run: echo "Hello! My first GitHub Action is working."
+    
+      - name: Show Current Date
+        run: date
