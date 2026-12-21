@@ -12,3 +12,8 @@ jobs:
     
       - name: Show Current Date
         run: date
+
+      - name: Show Repository Information
+        run: |
+          echo "Repository: ${{ github.repository }}"
+          echo "Branch: ${{ github.ref_name }}"
