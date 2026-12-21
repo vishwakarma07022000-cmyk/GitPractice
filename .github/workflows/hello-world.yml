@@ -17,3 +17,6 @@ jobs:
         run: |
           echo "Repository: ${{ github.repository }}"
           echo "Branch: ${{ github.ref_name }}"
+
+      - name: Use GitHub Secret
+        run: echo "${{ secrets.TRAINING_MESSAGE }}"
