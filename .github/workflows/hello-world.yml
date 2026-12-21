@@ -24,3 +24,17 @@ jobs:
       - name: Check Practice Branch
         if: github.ref_name == 'github-actions-practice'
         run: echo "We are working on the practice branch!"
+
+      - name: Check Success
+        if: success()
+        run: echo "All previous steps succeeded!"
+
+      - name: Check Failure
+        if: failure()
+        run: echo "Something went wrong!"
+
+      - name: Always Run
+        if: always()
+        run: echo "This step always runs!"
+
+        
