@@ -37,4 +37,5 @@ jobs:
         if: always()
         run: echo "This step always runs!"
 
-        
+      - name: Create Test Failure
+        run: exit 1
