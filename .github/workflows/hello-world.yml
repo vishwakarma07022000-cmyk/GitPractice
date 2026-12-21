@@ -20,3 +20,7 @@ jobs:
 
       - name: Use GitHub Secret
         run: echo "${{ secrets.TRAINING_MESSAGE }}"
+
+      - name: Check Practice Branch
+        if: github.ref_name == 'github-actions-practice'
+        run: echo "We are working on the practice branch!"
