@@ -29,13 +29,13 @@ jobs:
         if: success()
         run: echo "All previous steps succeeded!"
 
+      - name: Create Test Failure
+        run: exit 1
+
       - name: Check Failure
         if: failure()
         run: echo "Something went wrong!"
 
       - name: Always Run
         if: always()
-        run: echo "This step always runs!"
-
-      - name: Create Test Failure
-        run: exit 1
+        run: echo "This step always runs!"      
